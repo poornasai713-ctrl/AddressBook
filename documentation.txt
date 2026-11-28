@@ -1,0 +1,101 @@
+Name             : Gunduluru Poorna Sai
+Date             : 26/07/2026
+Description      : The following functions are implemented in the Address Book project to manage contact information efficiently.
+
+createContact()      :->Adds a new contact to the address book by collecting name, mobile number, and email ID from the user.
+                      ->Validates the name, mobile number, and email ID before storing the contact.
+                      ->Does not allow duplicate mobile numbers or email IDs.
+
+searchContact()      :->Displays search options: name, mobile number, and email ID.
+                      ->Calls the required search function based on the user choice.
+
+search_name()        :->Searches for a contact by name.
+                      ->Displays the name, mobile number, and email ID when the contact is found.
+
+search_mobile()      :->Searches for a contact by mobile number.
+                      ->Displays the contact details when the mobile number is found.
+
+search_email()       :->Searches for a contact by email ID.
+                      ->Displays the contact details when the email ID is found.
+
+editContact()        :->Searches for a contact using the contact name.
+                      ->Allows the user to edit only the name, mobile number, or email ID.
+                      ->Validates updated values and does not allow duplicate mobile numbers or email IDs.
+
+deleteContact()      :->Removes a contact from the address book based on the contact name entered by the user.
+                      ->Shifts the remaining contacts to maintain the correct order.
+
+displayallContacts() :->Displays all saved contacts with name, mobile number, and email ID.
+                      ->Displays an appropriate message when the address book is empty.
+
+savecontact()        :->Saves all contacts from memory into the contact.csv file.
+                      ->Stores the contact count in the first line and contact details in the following lines.
+
+loadcontact()        :->Loads previously saved contacts from contact.csv when the program starts.
+                      ->Allows the user to continue working with saved contacts without data loss.
+
+isValid_name()       :->Checks whether a name contains only letters and spaces.
+                      ->Does not allow empty names, special characters, digits, or consecutive spaces.
+
+isValid_mobile()     :->Checks whether a mobile number contains exactly 10 digits.
+
+isValid_mail()       :->Checks whether an email ID contains a valid @ symbol and a dot after @.
+                      ->Does not allow spaces or more than one @ symbol.
+
+isMobile_unique()    :->Checks whether a mobile number already exists in the address book.
+
+is_emailUnique()     :->Checks whether an email ID already exists in the address book.
+
+save and exit        :->Saves all current contacts into contact.csv before the program closes.
+                      ->Ensures contact details are available when the program runs again.
+
+sample input         : Options based on the menu.
+
+sample output        :
+
+1. Create contact
+2. Search contact
+3. Edit contact
+4. Delete contact
+5. Display all contacts
+6. Exit
+
+Enter your choice: 1
+Enter your name: Poorna Sai
+Enter your mobile number: 9632587410
+Enter your email: poornasai@gmail.com
+Contact created successfully.
+
+Enter your choice: 1
+Enter your name: Ravi Kumar
+Enter your mobile number: 9876543210
+Enter your email: ravi@gmail.com
+Contact created successfully.
+
+Enter your choice: 5
+
+----------------------------------------------------------------
+Name: Poorna Sai
+Mobile: 9632587410
+Email: poornasai@gmail.com
+----------------------------------------------------------------
+Name: Ravi Kumar
+Mobile: 9876543210
+Email: ravi@gmail.com
+----------------------------------------------------------------
+
+Enter your choice: 2
+1. Search by name
+2. Search by mobile number
+3. Search by email
+Enter your choice: 1
+Enter the name to search: Ravi Kumar
+
+Found
+Name: Ravi Kumar
+Mobile: 9876543210
+Email: ravi@gmail.com
+
+Enter your choice: 6
+Contacts saved successfully.
+Thank you!!!
